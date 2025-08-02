@@ -1,0 +1,2 @@
+# Secure-Multimodal-Assistant-for-IoT-Access-in-Noisy-Urban-Environments
+An offline-first secure assistant combining voice, face, and PIN authentication to control IoT devices, launch apps, and interact via chatbot. Features noise-resistant recognition, intrusion detection with alerts, role-based access, and privacy-focused local storage, operating reliably in noisy urban settings with online and offline resilience.
